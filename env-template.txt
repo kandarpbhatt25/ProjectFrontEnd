@@ -1,0 +1,11 @@
+# Frontend Environment Variables Template
+# Copy this to .env file in the TornaF directory
+
+# API Base URL (Backend server URL)
+VITE_BASE_URL=http://localhost:8000
+
+# Google OAuth Client ID (for Google login)
+VITE_GOOGLE_CLIENT_ID=your_google_client_id_here
+
+# Optional: Environment
+NODE_ENV=development 
